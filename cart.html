@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Cart - PutiPuti</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <header>
+    <a href="index.html" class="logo">PutiPuti<span>.</span></a>
+
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+    </nav>
+
+    <div class="nav-icons">
+      <a href="cart.html" class="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="cart-page">
+    <h1 class="heading">Your <span>Cart</span></h1>
+
+    <div class="cart-wrapper">
+
+      <!-- LEFT: ITEMS -->
+      <div class="cart-items" id="cart-container">
+        <!-- diisi JS -->
+      </div>
+
+      <!-- RIGHT: SUMMARY -->
+      <div class="cart-summary">
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+          <span>Total</span>
+          <span>$<span id="total">0</span></span>
+        </div>
+
+        <button class="btn" onclick="window.location.href='checkout.html'">
+          Checkout
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  
+</body>
+
+</html>

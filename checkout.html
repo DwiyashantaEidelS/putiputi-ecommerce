@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout - PutiPuti</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">PutiPuti<span>.</span></a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+        </nav>
+
+        <div class="nav-icons">
+            <a href="cart.html" class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <section class="checkout-page">
+
+        <h1 class="heading">Checkout</h1>
+
+        <div class="checkout-wrapper">
+
+            <!-- LEFT: ITEMS -->
+            <div class="checkout-left">
+                <h2>Your Items</h2>
+                <div id="checkout-items"></div>
+            </div>
+
+            <!-- RIGHT: SUMMARY + FORM -->
+            <div class="checkout-right">
+
+                <h2>Customer Info</h2>
+
+                <input type="text" id="name" placeholder="Full Name">
+                <textarea id="address" placeholder="Full Address"></textarea>
+
+                <div class="summary-box">
+                    <div class="summary-row">
+                        <span>Total</span>
+                        <strong>$<span id="checkout-total">0</span></strong>
+                    </div>
+
+                    <button onclick="placeOrder()" class="btn checkout-btn">
+                        Place Order
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+    
+</body>
+
+</html>
