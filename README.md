@@ -168,12 +168,9 @@ Stores order details:
 
 ## 📸 Screenshots
 
-Add your screenshots here.
-
 <img width="1873" height="852" alt="image" src="https://github.com/user-attachments/assets/01e02dca-e5a7-42f2-8e59-fcfffbc77b24" />
 <img width="1867" height="857" alt="image" src="https://github.com/user-attachments/assets/ef5cede6-5b4a-4348-8097-abe40a3e3d14" />
 <img width="1892" height="857" alt="image" src="https://github.com/user-attachments/assets/a4a86d30-44d7-40a6-b080-87e18de52ea5" />
-
 
 ---
 
